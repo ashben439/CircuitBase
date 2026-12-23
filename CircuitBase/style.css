@@ -1,0 +1,110 @@
+body{
+    background-color:rgb(18, 4, 32);
+    font:arial;
+    color:white;
+    margin:0px;
+}
+.heading{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    margin-top: -3px;
+    margin-left: -10px;
+    color:white;
+    background-color:rgb(11, 3, 20);
+    
+}
+.head{
+    font-size: 45px;
+    margin-left:-15px;
+    margin-top: -2px;
+}
+.nav{
+    display:flex;
+    gap:67px;
+    font-size: 30px;
+    color:white;
+    margin-top: 20px;
+}
+.nav a{
+    text-decoration:none;
+    color:white;
+}
+.explore{
+    background-color:blueviolet;
+    width: 450px;
+    height:100px;
+    font-size: 40px;
+    border-radius: 50px;
+    border-style:solid;
+    border-color:blueviolet;
+    color:white;
+}
+.lol{
+    color:blueviolet;
+}
+.ele{
+    font-size:60px;
+    line-height: 1.1;
+    margin-left: 20px;
+}
+.para{
+    color:rgb(161, 129, 192);
+    font-size:30px;
+}
+.loly{
+    color:blueviolet;
+    display:flex;
+    margin-top: 15px;
+}
+.all{
+    display:flex;
+    justify-content:space-between;
+    margin-top: 100px;
+}
+.first{
+    margin-left:40px;
+    border-color:rgb(174, 134, 213);
+    border-style:solid;
+    border-radius: 20px;
+    width:300px;
+    border-width:1px;
+    padding-left:60px;
+    padding-right: 20px;
+
+}
+.second{
+    margin-left: 30px;
+    border-color:rgb(174, 134, 213);
+    border-style:solid;
+    border-radius: 20px;
+    width:300px;
+     border-width:1px;
+     padding-left:60px;
+     padding-right:20px;
+}
+.third{
+    margin-left: 30px;
+    border-color:rgb(174, 134, 213);
+    border-style:solid;
+    border-radius: 20px;
+    width:300px;
+     border-width:1px;
+     padding-left:60px;
+     padding-right:20px;
+}
+.forth{
+    margin-left:40px;
+    border-color:rgb(174, 134, 213);
+    border-style:solid;
+    border-radius: 20px;
+    width:300px;
+     border-width:1px;
+     padding-left: 60px;
+     padding-right:20px;
+     margin-right:20px;
+}
+.tools{
+    font-size: 50px;
+    margin-top:60px;
+}
