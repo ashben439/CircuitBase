@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Ohm's Law Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="ohma">
+        <h1 class="nn"> Ohm's Law <span class="lol">Calculator
+        </span>
+        </h1>
+          <nav class="nova">
+         <a href="index.html" class="ohme">Go Back(HOME)</a>
+         </nav>
+         </div>
+        <p class="p">Solve for V,I & R</p>
+        </header>
+        <main>
+            <div class="maindiv">
+                <div class="dav">
+            <p class="pop">Select what you have to claculate:</p>
+            <select id="calculation" class="selectyour">
+                <option>Voltage</option>
+                <option>Resistance</option>
+                <option>Current</option>
+            </select>
+            </div>
+            <div class="Voltage">
+                <label for="Voltage" class="voltake">Voltage(V)</label>
+                <input type="number" placeholder="Enter your Voltage" id="Voltage" class="volta">
+            </div>
+            <div class="Current">
+                <label for="Current" class="currenty">Current(I)</label>
+                <input type="number" placeholder="Enter your Current" id="Current" class=" currenta">
+            </div>
+             <button class="betten">Calculate</button>
+             <div class="divvy">
+             <label for="Answer" class="anwer">Answer:</label><br>
+             <input type="number" id="result" placeholder="Your Calculated Result" class="inputy">
+             </div>
+            </div>          
+        </main>
+    </body>
+    <script src="ohms.js"></script>
+</html>
