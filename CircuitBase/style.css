@@ -8,23 +8,23 @@ body{
     display:flex;
     justify-content:space-between;
     padding:20px 50px;
-    margin-top: -3px;
-    margin-left: -10px;
+    margin-top: 0%;
+    margin-left: 0%;
     color:white;
     background-color:rgb(11, 3, 20);
     
 }
 .head{
-    font-size: 45px;
-    margin-left:-15px;
-    margin-top: -2px;
+    font-size: 250%;
+    margin-left:0%;
+    margin-top: 0%;
 }
 .nav{
     display:flex;
-    gap:67px;
-    font-size: 30px;
+    gap:8%;
+    font-size: 210%;
     color:white;
-    margin-top: 20px;
+    margin-top:  2%;
 }
 .nav a{
     text-decoration:none;
@@ -32,7 +32,7 @@ body{
 }
 .explore{
     background-color:blueviolet;
-    width: 450px;
+    width: 40%;
     height:100px;
     font-size: 40px;
     border-radius: 50px;
@@ -46,7 +46,7 @@ body{
 .ele{
     font-size:60px;
     line-height: 1.1;
-    margin-left: 20px;
+    margin-left: 0%;
 }
 .para{
     color:rgb(161, 129, 192);
@@ -55,12 +55,12 @@ body{
 .loly{
     color:blueviolet;
     display:flex;
-    margin-top: 15px;
+    margin-top: 0%;
 }
 .all{
     display:flex;
     justify-content:space-between;
-    margin-top: 100px;
+    margin-top: 0%;
 }
 .first{
     margin-left:40px;
@@ -105,6 +105,117 @@ body{
      margin-right:20px;
 }
 .tools{
+    font-size: 200%;
+    margin-top:3%;
+}
+.gg{
+    text-decoration:none;
+    color:white;
+}
+.nn{
+    font-size: 70px;
+    margin-left: 20%;
+    margin-top: 0%;
+    text-decoration:underline;
+    text-decoration-color:blueviolet
+}
+.p{
     font-size: 50px;
-    margin-top:60px;
+    margin-left: 35%;
+    margin-top: -30px;
+    text-decoration:underline;
+    text-decoration-color:rgb(169, 98, 236);
+}
+.ohma{
+     display:flex;
+}
+.ohme{
+    font-size: 200%;
+    text-decoration:none;
+    color:white;
+    margin-left: 0%;
+    margin-top: 20%;  
+}
+.nova{
+    margin-top: 1%;
+    margin-left: 12%;
+
+}
+.selectyour{
+width: 40%;
+font-size: 18px;
+margin-top: -30%;
+}
+.maindiv{
+   margin-left:auto;
+   margin-right:auto;
+   border-style:solid;
+   border-color:blueviolet;
+   width: 90%;
+   height:400px;
+   padding-left:50px;
+   border-radius: 10px;
+   box-shadow: 5px 5px rgb(46, 44, 44);
+   
+}
+.pop{
+    font-size:25px;
+    margin-top:0%;
+    margin-bottom:1%;
+}
+.Voltage{
+    width:50%;
+    display:flex;
+    height:30px;
+    margin-top: 75px;
+    margin-bottom: 20px; 
+    margin-left: 45%;
+}
+.voltake{
+    font-size: 25px;
+}
+.volta{
+    height: 25px;
+    margin-left:20px;
+}
+.currenty{
+     font-size: 25px;
+}
+.currenta{
+    height: 25px;
+    margin-left:20px;
+}
+.Current{
+    width:50%;
+    display:flex;
+    height:30px;
+    margin-top: 30px;
+    margin-bottom: 20px; 
+    margin-left: 45%;
+}
+.betten{
+    background-color:blueviolet;
+    width: 15%;
+    height:40px;
+    border-style:solid;
+    border-color:blueviolet;
+    border-radius: 20px;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+.inputy{
+    width:40%;
+    margin-top: 10px;
+    height: 25px;
+    font-size: 20px;
+}
+.divvy{
+    margin-top:30px;
+}
+.anwer{
+    font-size: 20px;
+}
+.dav{
+    margin-top:10px;
 }
