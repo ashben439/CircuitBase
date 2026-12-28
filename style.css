@@ -219,3 +219,145 @@ margin-top: -30%;
 .dav{
     margin-top:10px;
 }
+@media (max-width: 900px) {
+
+    .heading {
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav {
+        font-size: 150%;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .all {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .first, .second, .third, .forth {
+        margin: 0;
+        box-sizing: border-box;
+        width: 45%;
+    }
+
+    .ele {
+        font-size: 45px;
+    }
+
+    .explore {
+        width: 60%;
+        font-size: 28px;
+    }
+
+    .maindiv {
+        box-sizing: border-box;
+        height: auto;
+        min-height: 400px;
+        padding: 25px;
+    }
+
+    .Voltage, .Current {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+@media (max-width: 600px) {
+
+    .heading {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .head {
+        font-size: 180%;
+    }
+
+    .nav {
+        justify-content: center;
+        font-size: 120%;
+        gap: 18px;
+    }
+
+    .all {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .first, .second, .third, .forth {
+        width: 90%;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .ele {
+        font-size: 36px;
+    }
+
+    .para {
+        font-size: 20px;
+    }
+
+    .explore {
+        width: 90%;
+        height: 65px;
+        font-size: 22px;
+    }
+
+    .nn {
+        font-size: 42px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .p {
+        font-size: 30px;
+        margin-left: 0;
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .ohma {
+        flex-direction: column;
+    }
+
+    .ohme {
+        margin-top: 20px;
+    }
+
+    .nova {
+        margin-left: 0;
+    }
+
+    .selectyour {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .maindiv {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .Voltage, .Current {
+        flex-direction: column;
+        height: auto;
+        margin: 20px 0;
+        gap: 8px;
+    }
+
+    .volta, .currenta, .inputy {
+        box-sizing: border-box;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .betten {
+        width: 100%;
+    }
+}
