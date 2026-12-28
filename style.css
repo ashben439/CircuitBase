@@ -3,6 +3,8 @@ body{
     font:arial;
     color:white;
     margin:0px;
+    padding-left:5px;
+    padding-right:5px;
 }
 .heading{
     display:flex;
@@ -195,14 +197,15 @@ margin-top: -30%;
 }
 .betten{
     background-color:blueviolet;
-    width: 15%;
-    height:40px;
+    width: 20%;
+    height:55px;
     border-style:solid;
     border-color:blueviolet;
-    border-radius: 20px;
+    border-radius: 25px;
     color:white;
     font-size:18px;
     cursor:pointer;
+    margin-left:580px;
 }
 .inputy{
     width:40%;
@@ -211,7 +214,7 @@ margin-top: -30%;
     font-size: 20px;
 }
 .divvy{
-    margin-top:30px;
+    margin-top:-10px;
 }
 .anwer{
     font-size: 20px;
@@ -360,4 +363,86 @@ margin-top: -30%;
     .betten {
         width: 100%;
     }
+}
+.divy{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    margin-top: 0%;
+    margin-left: 0%;
+    color:white;
+    background-color:rgb(11, 3, 20);
+}
+.go{
+    color:blueviolet;
+}
+.paragy{
+      font-size: 250%;
+    margin-left:0%;
+    margin-top: 0%;
+}
+.aa{
+     display:flex;
+    gap:8%;
+    font-size: 180%;
+    color:white;
+    margin-top:  0%;
+}
+.aa a{
+    text-decoration:none;
+    color:white;
+}
+.spanner{
+    color:blueviolet;
+    margin-left: 5%;
+    font-size: 40px;
+}
+.hood{
+    font-size:40px;
+    margin-top:20px;
+    margin-bottom:0px;
+}
+.paragraphy{
+    font-size: 20px;
+}
+.alogn{
+    display:flex;
+    gap: 60px;
+    margin-top:50px;
+}
+.one{
+    border-color:rgb(174, 134, 213);
+    border-style:solid;
+    border-radius: 20px;
+    width:300px;
+     border-width:1px;
+     padding-left:40px;
+}
+.two{
+    border-color:rgb(174, 134, 213);
+    border-style:solid;
+    border-radius:20px;
+    width:300px;
+    border-width:1px;
+    padding-left:40px;
+}
+.three{
+    border-color:rgb(174, 134, 213);
+    border-style:solid;
+    border-radius: 20px;
+    width:300px;
+    border-width:1px;
+    padding-left:40px;
+}
+.four{
+    border-color:rgb(174, 134, 213);;
+    border-style:solid;
+    border-radius:20px;
+    border-width:1px;
+    width:300px;
+    padding-left:20px;
+}
+.dot{
+    font-size:22px;
+    font-style:bold;
 }
