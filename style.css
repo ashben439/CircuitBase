@@ -57,6 +57,7 @@ body{
 .para{
     color:rgb(161, 129, 192);
     font-size:30px;
+    padding:20px;
 }
 .loly{
     color:blueviolet;
@@ -281,148 +282,7 @@ border-radius: 6px;
     margin-bottom: 30px;
     padding-bottom:20px;
 }
-@media (max-width: 900px) {
 
-    .heading {
-        padding: 20px;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .nav {
-        font-size: 150%;
-        gap: 20px;
-        flex-wrap: wrap;
-    }
-
-    .all {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 20px;
-    }
-
-    .first, .second, .third, .forth {
-        margin: 0;
-        box-sizing: border-box;
-        width: 45%;
-    }
-
-    .ele {
-        font-size: 45px;
-    }
-
-    .explore {
-        width: 60%;
-        font-size: 28px;
-    }
-
-    .maindiv {
-        box-sizing: border-box;
-        height: auto;
-        min-height: 400px;
-        padding: 25px;
-    }
-
-    .Voltage, .Current {
-        margin-left: 0;
-        width: 100%;
-    }
-}
-@media (max-width: 600px) {
-
-    .heading {
-        flex-direction: column;
-        align-items: center;
-        padding: 15px;
-    }
-
-    .head {
-        font-size: 180%;
-    }
-
-    .nav {
-        justify-content: center;
-        font-size: 120%;
-        gap: 18px;
-    }
-
-    .all {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .first, .second, .third, .forth {
-        width: 90%;
-        margin: 0;
-        padding: 20px;
-    }
-
-    .ele {
-        font-size: 36px;
-    }
-
-    .para {
-        font-size: 20px;
-    }
-
-    .explore {
-        width: 90%;
-        height: 65px;
-        font-size: 22px;
-    }
-
-    .nn {
-        font-size: 42px;
-        margin-left: 0;
-        text-align: center;
-    }
-
-    .p {
-        font-size: 30px;
-        margin-left: 0;
-        margin-top: 0;
-        text-align: center;
-    }
-
-    .ohma {
-        flex-direction: column;
-    }
-
-    .ohme {
-        margin-top: 20px;
-    }
-
-    .nova {
-        margin-left: 0;
-    }
-
-    .selectyour {
-        width: 100%;
-        margin-top: 10px;
-    }
-
-    .maindiv {
-        width: 95%;
-        padding: 15px;
-    }
-
-    .Voltage, .Current {
-        flex-direction: column;
-        height: auto;
-        margin: 20px 0;
-        gap: 8px;
-    }
-
-    .volta, .currenta, .inputy {
-        box-sizing: border-box;
-        width: 100%;
-        margin-left: 0;
-    }
-
-    .betten {
-        width: 100%;
-    }
-}
 .divy{
     display:flex;
     justify-content:space-between;
@@ -453,53 +313,57 @@ border-radius: 6px;
 }
 .spanner{
     color:blueviolet;
-    margin-left: 5%;
+    margin-left: 0;
     font-size: 40px;
 }
 .hood{
-    font-size:40px;
-    margin-top:20px;
-    margin-bottom:0px;
+    font-size:44px;
+    margin-bottom:12px;
+    color:white;
 }
 .paragraphy{
-    font-size: 20px;
+    font-size: 18px;
 }
 .alogn{
-    display:flex;
-    gap: 60px;
-    margin-top:50px;
-}
-.one{
-    border-color:rgb(174, 134, 213);
-    border-style:solid;
-    border-radius: 20px;
-    width:300px;
-     border-width:1px;
-     padding-left:40px;
+    display:grid;
+    gap: 24px;
+    margin:35px 0;
 }
 .two{
-    border-color:rgb(174, 134, 213);
     border-style:solid;
-    border-radius:20px;
-    width:300px;
-    border-width:1px;
-    padding-left:40px;
+    border-radius:16px;
+    width:100%;
+    min-height:100px;
+   border:1px #7135b5;
+   background:#15121c;
+    padding:20px;
+    box-sizing:border-box;
+    align-items:center;
+    display:flex;
 }
 .three{
-    border-color:rgb(174, 134, 213);
-    border-style:solid;
-    border-radius: 20px;
-    width:300px;
-    border-width:1px;
-    padding-left:40px;
+   border-style:solid;
+    border-radius:16px;
+    width:100%;
+    min-height:100px;
+   border:1px #7135b5;
+   background:#15121c;
+    padding:20px;
+    box-sizing:border-box;
+    align-items:center;
+    display:flex;
 }
 .four{
-    border-color:rgb(174, 134, 213);;
-    border-style:solid;
-    border-radius:20px;
-    border-width:1px;
-    width:300px;
-    padding-left:20px;
+   border-style:solid;
+    border-radius:16px;
+    width:100%;
+    min-height:100px;
+   border:1px #7135b5;
+   background:#15121c;
+    padding:20px;
+    box-sizing:border-box;
+    align-items:center;
+    display:flex;
 }
 .lola{
     font-size: 50px;
@@ -515,4 +379,44 @@ border-radius: 6px;
     TEXT-ALIGN:CENTER;
     MARGIN: 10PX 0 35PX;
     COLOR:#A1A1AA;
+}
+.dovy{
+    background:#151515;
+    border:1px solid #302344;
+    border-radius:16px;
+    padding:30px;
+    width: 100%;
+    font-size: 15px;
+    box-sizing:border-box;
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    align-items: center;
+    margin-top:18px;
+}
+.qwer{
+    max-width:1200px;
+    margin: 40px auto;
+    padding:20px;
+}
+.alluy{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+.dovy h2{
+    font-size:20px;
+    margin-top:0;
+}
+.dovy p{
+    font-size:16px;
+    padding:7px 0;
+    margin:4px 0;
+    border-bottom:1px solid #292333;
+}
+.imag{
+    width:270px;
+    height:200px;
+    object-fit:contain;
+    object-position:center;
 }
